@@ -1,0 +1,23 @@
+# Environment and secrets
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Runtime data
+wallapop_data/
+
+# IDE and tools
+.idea/
+.vscode/
+.claude/
+*.swp
+
+# macOS
+.DS_Store
+
+# Logs
+*.log

@@ -1,0 +1,1 @@
+*/10 * * * * /bin/bash -c 'cd /path/to/wallapop-notifier && source .env && ./venv/bin/python wallapop_monitor.py --url "YOUR_WALLAPOP_SEARCH_URL"' >> /tmp/wallapop.log 2>&1
